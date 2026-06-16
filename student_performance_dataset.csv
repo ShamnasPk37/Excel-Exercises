@@ -1,0 +1,93 @@
+,,study hour,
+Row Labels,Min of study_hours_per_day,Average of study_hours_per_day2,Max of study_hours_per_day3
+Practical,0.5,3.99,8.8
+Visual,0.5,3.94,8.6
+Reading,0.5,3.99,8.5
+Audio,0.5,4.04,8.4
+Grand Total,0.5,3.99,8.8
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,deep work sssion,
+Row Labels,Min of deep_work_sessions,Average of deep_work_sessions2,Max of deep_work_sessions3
+Audio,0,3.43,7
+Practical,0,3.60,7
+Reading,0,3.53,7
+Visual,0,3.48,7
+Grand Total,0,3.51,7
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,assignment completions,
+Row Labels,Min of assignment_completion_rate,Average of assignment_completion_rate2,Max of assignment_completion_rate3
+Audio,40,69.58,100
+Practical,40,69.88,100
+Reading,40,69.67,100
+Visual,40,70.53,100
+Grand Total,40,69.93,100
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,attendance percentage,
+Row Labels,Min of attendance_percentage,Average of attendance_percentage2,Max of attendance_percentage3
+Audio,50,75.32,100
+Practical,50,75.54,100
+Reading,50,73.65,100
+Visual,50,73.76,100
+Grand Total,50,74.56,100
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,social media hour,
+Row Labels,Min of social_media_hours,Average of social_media_hours2,Max of social_media_hours3
+Audio,0,2.99,8.9
+Reading,0,2.99,7.4
+Practical,0,2.91,7.1
+Visual,0,2.91,6.7
+Grand Total,0,2.95,8.9
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,demoscrolling before sleep,
+Row Labels,Min of doomscrolling_before_sleep,Average of doomscrolling_before_sleep2,Max of doomscrolling_before_sleep3
+Audio,0,0.51,1
+Practical,0,0.49,1
+Reading,0,0.49,1
+Visual,0,0.48,1
+Grand Total,0,0.49,1
